@@ -1,0 +1,67 @@
+/* skip link for accessibility purposes */
+.skip-link {
+    position: absolute;
+    top: -50px;
+    left: 0;
+    background-color: #ffffff;
+    color: #000000;
+    padding: 1rem;
+    z-index: 100;
+}
+
+.skip-link:focus {
+    top: 0;
+}
+
+a:focus-visible {
+    outline: 3px solid #26a682;
+    outline-offset: 4px;
+}
+
+/* Mobile layout is the default. The desktop and tablet versions will be added using media queries.
+site header is using flexbox to arrange the logo and the navigation link in a column layout.
+ The header is centered and the background is black */
+.site-header {
+    display: flex;
+    flex-direction:column;
+    align-items: center;
+    background-color: #3c3b3a;
+}
+/* Setting logo size*/
+.logo {
+    width: 150px;
+    height: auto;
+}
+
+/* main navigation links are arranged in a column layout and centered. 
+The links have no text decoration, a font size of 26px, and a font family of Raleway.
+ The links have a padding of 0.5rem 1rem and a transition effect on hover. On hover, the font weight changes to 700. */
+.main-navigation {
+    display: flex;
+    justify-content: center;
+}
+
+.main-navigation ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    padding: 0 0 2rem;
+    margin: 0;
+}
+
+.main-navigation a {
+    text-decoration: none;
+    color: #f2f2f2;
+    font-size: 26px;
+    font-family: "Raleway", sans-serif;
+    font-weight: 400;
+    padding: 0.5rem 1rem;
+    transition: color 0.3s ease;
+}
+
+.main-navigation a:hover, .main-navigation a:focus {
+    font-weight: 700; 
+}
+
