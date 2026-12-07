@@ -39,6 +39,7 @@ The links have no text decoration, a font size of 26px, and a font family of Ral
 .main-navigation {
     display: flex;
     justify-content: center;
+    margin:0;
 }
 
 .main-navigation ul {
@@ -65,3 +66,139 @@ The links have no text decoration, a font size of 26px, and a font family of Ral
     font-weight: 700; 
 }
 
+/* Setting the fonts for the headings and text for the whole website. I was setting the fonts in each section and it was repetitive.
+I googled how to set the fonts for the whole website and found this solution. */
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: "Raleway", sans-serif;
+    font-weight: 600;
+}
+
+p {
+    font-family: "Raleway", sans-serif;
+    font-weight: 400;
+}
+
+h1 {
+    font-size: 2.5rem;
+}
+
+h2 {
+    font-size: 2rem;
+}
+
+h3 {
+    font-size: 1.75rem;
+}
+
+h4 {
+    font-size: 1.5rem;
+}
+
+p {
+    font-size: 1rem;
+}
+
+/* Hero section is using flexbox to arrange the content in a column layout and center it.
+    The background color is light gray and the padding is 2rem on all sides. */
+.hero{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem 2rem;
+    background-color: #f2f2f2;
+    margin: 0;
+}
+
+/* Hero heading text is using grid layout to arrange the heading and paragraph in a single column layout.
+    The gap between the heading and paragraph is 2rem. The text is aligned to the left and the color is dark gray. */
+.hero-heading-text {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    text-align: left;
+    color: #3c3b3a;
+}
+
+.hero-heading-text h1 {
+    margin: 0;
+}
+.hero-heading-text p {
+    font-size: 1.2rem;
+    line-height: 1.5;
+    margin: 0;
+}
+
+/* Hero icons are using grid layout to arrange the icons in two columns and center them.
+    The gap between the icons is 4rem vertically and 10rem horizontally. The padding is 2rem on top and bottom. */
+.hero-icons {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 4rem 10rem;
+}
+
+/* Hero icon is using flexbox to arrange the icon and text in a column layout and center them.
+    The width and height of the icon is 75px. The text is aligned to the center and the color is green. */
+.hero-icon {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 75px;
+    height: 75px;
+}
+
+.hero-icon p {
+    margin-top: 0.5rem;
+    color: #26A682;
+    max-width: 100px;
+
+}
+/* Asked AI: "how can I justify the icons such that the first row, 
+one is left and one icon is to the right and it gave me this solutio */
+.hero-icon:nth-child(odd) {
+    justify-self: start;
+}   
+
+.hero-icon:nth-child(even) {
+    justify-self: end;
+}
+
+/* Hero button is using inline-block to allow the button to have a width and height.
+    The width is 90% of the parent container. The box shadow is used to create a shadow effect.
+    The padding is 0.75rem on top and bottom and 1.5rem on left and right. The background color is green and the text color is white.
+    The text is aligned to the center and the font size is 1rem. The border radius is 3rem to create rounded corners.
+    The font family is Raleway and the font weight is 700. The transition effect is used to change the background color on hover. */
+.hero-button {
+    display: inline-block;
+    margin-top: 4rem;
+    width: 90%;
+    box-shadow: 0 1rem 1rem rgba(0, 0, 0, 0.3);
+    padding: 0.75rem 1.5rem;
+    background-color: #26A682;
+    color: #f2f2f2;
+    text-decoration: none;
+    text-align: center;
+    font-size: 1rem;
+    border-radius: 3rem;
+    font-family: "Raleway", sans-serif;
+    font-weight: 700;
+    font-size: 2rem;
+    transition: background-color 0.3s ease;
+}
+
+/* Hero button hover and focus state changes the background color to a darker green and increases the font weight to 800. */
+.hero-button:hover, .hero-button:focus {
+    background-color: #1e7a5c;
+    font-weight: 800;
+}
+
+.hero-image {
+    width: 90%;
+    height: auto;
+    margin-top: 5rem;
+    padding: 0 2rem;
+}

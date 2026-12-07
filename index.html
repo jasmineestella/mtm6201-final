@@ -11,6 +11,8 @@
     <!-- Skip link for accessibility -->
     <a href="#main-content" class="skip-link">Skip to main content</a>
 
+<!-- Header section with logo and navigation, the navigationlinks are wrapped by a nav element, 
+     both the navigation element and the logo link are wrapped in a div element to allow stylinng them as a whole -->
     <header>
         <div class="site-header">
 
@@ -29,6 +31,55 @@
         </div>
 
     </header>
+
+    <!--main element is added for accessibility, 
+     it contains the main content of the page and is given an id to allow the skip link to work -->
+    <main id="main-content">
+
+        <section class="hero" id="hero" aria-label="Hero Section">
+            <div class="hero-heading-text">
+                <h1 id="hero-heading">Discover Your Arc.</h1>
+                <p>With Algonquin College's newest facility, 
+                    there's always something for everyone to discover and enjoy!</p>
+            </div>
+
+            <div class="hero-icons">
+                <div class="hero-icon">
+                    <img src="icons/bowling-ball-solid-full.svg" alt="Bowling Ball Icon">
+                    <p>Bowling</p>
+                </div>
+
+                <div class="hero-icon">
+                    <img src="icons/person-hiking-solid-full.svg" alt="Rock climbing Icon">
+                    <p>Rock Climbing</p>
+                </div>
+
+                <div class="hero-icon">
+                    <img src="icons/dumbbell-solid-full.svg" alt="Dumbbell Icon">
+                    <p>Fitness Center</p>
+                </div>
+
+                <div class="hero-icon">
+                    <img src="icons/basketball-solid-full.svg" alt="Indoor Court Icon">
+                    <p>Indoor Court</p>
+                </div>
+            </div>
+
+            <a href="#get-started" class="hero-button">Get Started</a>
+
+            <img src="images/discover.svg" alt="Discover Arc" class="hero-image">
+
+            
+        </section>
+
+
+
+
+
+
+
+
+    </main>
 
 </body>
 </html>
