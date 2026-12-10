@@ -17,7 +17,8 @@ a:focus-visible {
     outline: 3px solid #26a682;
     outline-offset: 4px;
 }
-
+/* Home page is using a mobile-first approach, with the default layout being for mobile devices. 
+The desktop and tablet versions will be added using media queries. */
 /* Mobile layout is the default. The desktop and tablet versions will be added using media queries.
 site header is using flexbox to arrange the logo and the navigation link in a column layout.
  The header is centered and the background is black */
@@ -201,4 +202,143 @@ one is left and one icon is to the right and it gave me this solutio */
     height: auto;
     margin-top: 5rem;
     padding: 0 2rem;
+}
+
+.discover-1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0;
+    background-color: #f2f2f2;
+    margin: 0;
+}
+
+.discover-image-1 {
+    width: 100%;
+    aspect-ratio: 2/1;
+    object-fit: cover;
+    padding:0;
+    margin:0;
+}
+
+.discover-subsection {
+    display: flex;
+    flex-direction: column;
+    padding: 2rem 2rem;
+    margin: 0;
+}
+
+.discover-text{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    text-align: left;
+    margin: 0;
+}
+
+.discover-text h2 {
+    margin: 0;
+    color:#3c3b3a;
+    font-style: italic;
+}
+
+.discover-text h3 {
+    margin: 0;
+    color:#26a682;
+    font-weight:400;
+}
+
+.discover-text p{
+    line-height: 2;
+    margin: 0;
+}
+
+.discover-btn {
+    display: inline-block;
+    align-self: flex-end;
+    margin-top: 2rem;
+    width: 110px;
+    box-shadow: 0 1rem 1rem rgba(0, 0, 0, 0.3);
+    padding: 0.75rem 1.5rem;
+    background-color: #26A682;
+    color: #f2f2f2;
+    text-decoration: none;
+    text-align: center;
+    border-radius: 3rem;
+    font-family: "Raleway", sans-serif;
+    font-weight: 500;
+    font-size: 1.25rem;
+    transition: background-color 0.3s ease;
+}
+
+.discover-btn:hover, .discover-btn:focus {
+    background-color: #1e7a5c;
+    font-weight: 700;
+}
+
+.pres-statement {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem 3rem 3rem;
+    background-color: #3c3b3a;
+    color: #f2f2f2;
+    margin: 0;
+}
+
+.pres-statement-content {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    align-items: center;
+    text-align: center;
+    margin: 0;
+}
+
+.pres-image {
+    width: 50%;
+    aspect-ratio: 1/1;
+    border-radius: 50%;
+    border: 5px solid #f2f2f2;
+    object-fit: cover;
+    padding:0;
+    margin:0;
+}
+
+.pres-statement-content h2 {
+    margin: 0;
+}
+
+.pres-statement-content h3 {
+    margin: 0;
+}
+
+.pres-statement-content p {
+    line-height: 2;
+    margin: 0;
+}
+
+.site-footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem 2rem;
+    gap: 1rem;
+    background-color: #3c3b3a;
+    color: #f2f2f2;
+    margin: 0;
+}
+
+.site-footer h3 {
+    margin: 0;
+}
+
+.social-media-links {
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+    padding: 0;
+    margin: 0;
 }
