@@ -38,9 +38,9 @@ site header is using flexbox to arrange the logo and the navigation link in a co
 The links have no text decoration, a font size of 26px, and a font family of Raleway.
  The links have a padding of 0.5rem 1rem and a transition effect on hover. On hover, the font weight changes to 700. */
 .main-navigation {
-    display: flex;
     justify-content: center;
     margin:0;
+    padding: 0;
 }
 
 .main-navigation ul {
@@ -160,11 +160,11 @@ p {
 }
 /* Asked AI: "how can I justify the icons such that the first row, 
 one is left and one icon is to the right and it gave me this solutio */
-.hero-icon:nth-child(odd) {
+.hero-icons:nth-child(odd) {
     justify-self: start;
 }   
 
-.hero-icon:nth-child(even) {
+.hero-icons:nth-child(even) {
     justify-self: end;
 }
 
@@ -204,7 +204,9 @@ one is left and one icon is to the right and it gave me this solutio */
     padding: 0 2rem;
 }
 
-.discover-1 {
+/* Discover sections are using flexbox to arrange the content in a column layout and center it.
+    The background color is light gray and the padding is 0 on all sides. */
+.discover-1, .discover-2 {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -213,20 +215,24 @@ one is left and one icon is to the right and it gave me this solutio */
     margin: 0;
 }
 
-.discover-image-1 {
+/* Discover images are using 100% width and an aspect ratio of 2:1 to maintain the aspect ratio of the image.
+    The object-fit property is used to cover the entire container. The padding and margin are set to 0. */
+.discover-image-1, .discover-image-2 {
     width: 100%;
     aspect-ratio: 2/1;
     object-fit: cover;
     padding:0;
     margin:0;
 }
-
+/* Discover subsection is using flexbox to arrange the content in a column layout and center it.
+    The padding is 2rem on top and bottom and 2rem on left and right. The margin is set to 0. */
 .discover-subsection {
     display: flex;
     flex-direction: column;
     padding: 2rem 2rem;
     margin: 0;
 }
+
 
 .discover-text{
     display: grid;
@@ -253,6 +259,11 @@ one is left and one icon is to the right and it gave me this solutio */
     margin: 0;
 }
 
+/* Discover button is using inline-block to allow the button to have a width and height.
+    The width is 110px. The box shadow is used to create a shadow effect.
+    The padding is 0.75rem on top and bottom and 1.5rem on left and right. The background color is green and the text color is white.
+    The text is aligned to the center and the font size is 1.25rem. The border radius is 3rem to create rounded corners.
+    The font family is Raleway and the font weight is 500. The transition effect is used to change the background color on hover. */
 .discover-btn {
     display: inline-block;
     align-self: flex-end;
@@ -285,7 +296,8 @@ one is left and one icon is to the right and it gave me this solutio */
     color: #f2f2f2;
     margin: 0;
 }
-
+/* President's statement content is using flexbox to arrange the content in a column layout and center it.
+    The gap between the elements is 1rem. The text is aligned to the center and the margin is set to 0. */
 .pres-statement-content {
     display: flex;
     flex-direction: column;
@@ -294,7 +306,8 @@ one is left and one icon is to the right and it gave me this solutio */
     text-align: center;
     margin: 0;
 }
-
+/* President's image is using 50% width and an aspect ratio of 1:1 to maintain the aspect ratio of the image.
+    The border radius is set to 50% to create a circular image. The border is set to 5px solid light gray. The object-fit property is used to cover the entire container. The padding and margin are set to 0. */
 .pres-image {
     width: 50%;
     aspect-ratio: 1/1;
@@ -317,7 +330,9 @@ one is left and one icon is to the right and it gave me this solutio */
     line-height: 2;
     margin: 0;
 }
-
+/* Site footer is using flexbox to arrange the content in a column layout and center it.
+    The padding is 2rem on top and bottom and 2rem on left and right.
+     The background color is dark gray and the text color is light gray. The margin is set to 0. */
 .site-footer {
     display: flex;
     flex-direction: column;
@@ -342,4 +357,608 @@ one is left and one icon is to the right and it gave me this solutio */
     padding: 0;
     margin: 0;
 }
+/* About intro section is using flexbox to arrange the content in a column layout and center it.
+    The padding is 2rem on top and bottom and 2rem on left and right. The background color is white. The margin is set to 0. */
+.about-intro{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem 2rem;
+    background-color: #ffffff;
+    margin: 0;
+}
+/* About intro text is using flexbox to arrange the content in a column layout and center it.
+    The gap between the elements is 1rem. The text is aligned to the left and the margin is set to 0. */
+.about-intro-text {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    text-align: left;
+    margin: 0;
+}
 
+.about-intro-text h1 {
+    margin: 0;
+}
+
+.about-intro-text p {
+    margin: 0;
+    line-height: 1.5;
+}
+
+.about-intro-image {
+    width: 90%;
+    height: auto;
+    padding:0 2rem;
+    margin-top: 2rem;
+}
+/* About section is using flexbox to arrange the content in a column layout and center it.
+    The padding is 0 on all sides. The background color is light gray. The margin is set to 0. */
+.about{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0;
+    gap: 2rem;
+    background-color: #f2f2f2;
+    margin: 0;
+}
+/* I asked AI how to center the heading inside the image,
+ and it suggested to use CSS flexbox to center the heading both vertically and horizontally.
+ I also added a linear gradient to the background image to make the text more readable.
+and to use background-image.*/
+.about-heading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    margin: 0;
+    color: #f2f2f2;
+    background-image: linear-gradient(rgba(15, 85, 65, 0.75), rgba(15, 85, 65, 0.75)), url('../images/about.jpg');
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 250px;
+}
+
+.about-heading h2 {
+    margin: 0;
+    padding-top: 2rem;
+    font-size: 3rem;
+}
+
+.about-content {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    text-align: left;
+    padding-bottom: 2rem;
+    margin: 0;
+}
+
+.content-item {
+    margin: 0;
+    padding: 0 2rem;
+    color: #3c3b3a;
+}
+
+.content-item h3 {
+    margin: 0 0 1rem;
+    font-style: italic;
+}
+
+.content-item p {
+    margin: 0;
+    line-height: 2;
+}
+/* Services section is using flexbox to arrange the content in a column layout and center it.
+    The padding is 0 on all sides. The background color is light gray. The margin is set to 0. */
+.services {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0;
+    gap: 0;
+    margin: 0;
+}
+/* Services heading is using flexbox to arrange the content in a column layout and center it.
+    The text is aligned to the center and the background image is set to cover the entire container.
+    The height is set to 250px and the margin is set to 0. */
+.services-heading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    margin: 0;
+    color: #f2f2f2;
+    background-image: linear-gradient(rgba(15, 85, 65, 0.75), rgba(15, 85, 65, 0.75)), url('../images/services.jpg');
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 250px;
+    margin:0;
+}
+/* Services heading h2 is using a margin of 0 and a padding-top of 2rem.
+    The font size is set to 3rem. */
+.services-heading h2 {
+    margin: 0;
+    padding-top: 2rem;
+    font-size: 3rem;
+}
+
+.services-content-1 {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    text-align: left;
+    background-color: #ffffff;
+    margin: 0;
+    padding: 2rem 3rem;
+}
+
+.services-image-1 {
+    display:none;
+}
+
+.services-text-1 {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    text-align: left;
+    margin: 0;
+    padding: 0;
+}
+
+.services-text-1 h3 {
+    margin: 0;
+    color: #3c3b3a;
+}
+
+.services-text-1 h4 {
+    margin: 0;
+    color: #26a682;
+    font-weight: 400;
+}
+
+.services-text-1 p {
+    margin: 0;
+    line-height: 2;
+    color: #3c3b3a;
+}
+/* Services content 2 is using flexbox to arrange the content in a row layout and center it.
+    The gap between the elements is 1rem. The text is aligned to the left and the background color is light gray.
+    The padding is 2rem on top and bottom and 3rem on left and right. The margin is set to 0. */
+.services-content-2 {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    text-align: left;
+    background-color: #f2f2f2;
+    margin: 0;
+    padding: 2rem 3rem;
+}
+/* Services image 2 is using 100% width and an aspect ratio of 4:1 to maintain the aspect ratio of the image.
+    The object-fit property is used to cover the entire container. The padding and margin are set to 0. */
+.subscribe-section {
+   background-color: #3c3b3a;
+   width: 100%;
+}
+/* Subscribe section is using flexbox to arrange the content in a column layout and center it.
+    The padding is 2rem on top and bottom and 2rem on left and right. The background color is dark gray. The margin is set to 0. */
+.subscribe {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 2rem 2rem;
+    width: 100%;
+    color: #f2f2f2;
+    gap: 1rem;
+    margin: 0;
+}
+
+.subscribe h2 {
+    margin: 0;
+    padding-right: 2rem;
+}
+/* Subscribe button is using inline-block to allow the button to have a width and height.
+    The width is 200px. The box shadow is used to create a shadow effect.
+    The padding is 0.75rem on top and bottom and 1.5rem on left and right. The background color is green and the text color is white.
+    The text is aligned to the center and the font size is 2rem. The border radius is 3rem to create rounded corners.
+    The font family is Raleway and the font weight is 700. The transition effect is used to change the background color on hover. */
+.subscribe .discover-btn {
+    align-self: center;
+    margin-top: 0;
+    margin-right: 3rem;
+}
+/* Subscribe button hover and focus state changes the background color to a darker green and increases the font weight to 800. */
+.thanks {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 2rem 2rem;
+    color: #3c3b3a;
+    background-color: #ffffff;
+    gap: 1rem;
+    margin: 0;
+}
+
+.thanks h2 {
+    margin: 0;
+}
+
+.thanks-links {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    padding: 0;
+    margin: 0;
+}
+
+.thanks-image {
+    width: auto;
+    max-width: 90%;
+    height: 120px;
+    margin: 0;
+}
+/* Contact section is using flexbox to arrange the content in a column layout and center it.
+    The padding is 2rem on top and bottom and 2rem on left and right. The background color is white. The margin is set to 0. */
+.contact-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem 2rem;
+    gap: 2rem;
+    background-color: #ffffff;
+    margin: 0;
+}
+
+.contact-text {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    text-align: left;
+    margin: 0;
+}
+
+.contact-text h1 {
+    margin: 0;
+}
+
+.contact-text p {
+    margin: 0;
+    line-height: 1.5;
+}
+
+.contact-image {
+    width: 90%;
+    height: auto;
+    padding:0 2rem;
+    margin-top: 2rem;
+    max-width: 600px;
+}
+/* Container class is used to set the font family and font size for the entire website. */
+.container {
+    font-family: "Raleway", sans-serif;
+    font-size: 1rem;
+}
+/* Contact box is using flexbox to arrange the content in a column layout and center it.
+    The padding is 2rem on top and bottom and 2rem on left and right. The background color is green and the text color is white. The margin is set to 0. */
+.contact-box {
+    background-color: #26a682;
+    color: #ffffff;
+}
+/* Location section is using flexbox to arrange the content in a column layout and center it.
+    The padding is 2rem on top and bottom and 2rem on left and right. The background color is white. The margin is set to 0. */
+.location {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem 2rem;
+    gap: 2rem;
+    background-color: #ffffff;
+    margin: 0;
+}
+
+.location-text {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    text-align: left;
+    margin: 0;
+        color: #3c3b3a;
+}
+
+.location-text h2 {
+    margin: 0;
+}
+
+.location-text h4 {
+    margin: 0;
+}
+
+.location-text p {
+    margin: 0;
+    line-height: 1.5;
+}
+
+.location iframe {
+    width: 100%;
+    height: 300px;
+    border: 0;
+    border-radius: 10px;
+    margin-top: 1rem;
+}
+
+
+
+
+
+/* Tablet layout*/
+@media (min-width: 768px) {
+
+    .site-header {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 0 2rem;
+        margin: 0;
+    }
+
+    .main-navigation ul {
+        flex-direction: row;
+        align-items: center;
+        gap: 1rem;
+        margin: 0;
+        padding: 0;
+    }
+
+    h1 {
+        font-size: 3.5rem;
+    }
+
+    h2 {
+        font-size: 3rem;
+    }
+
+    h3 {
+        font-size: 2.5rem;
+    }
+
+    h4 {
+        font-size: 2.25rem;
+    }
+
+    p {
+        font-size: 1.25rem;
+    }
+
+    .hero-heading-text p {
+        font-size: 1.5rem;
+    }
+
+    .hero-icons {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    align-items: center;
+    gap: 7rem;
+    }
+
+    .hero-button {
+        width: 50%;
+        font-size: 3rem;
+    }
+
+    .hero-image {
+        width: 50%;
+        margin-top: 2rem;
+    }
+
+    .discover-image-1, .discover-image-2 {
+        width: 100%;
+        aspect-ratio: 4/1;
+    }
+ 
+    .discover-btn {
+        width: 200px;
+        font-size: 2rem;
+    }
+
+    .pres-statement-content {
+        display: grid;
+        grid-template-columns: 1fr 2fr;
+        align-items: center;
+        gap: 0.5rem 2.5rem;
+        text-align: left;
+        max-width: 900px;
+    }
+
+    .pres-image {
+        grid-column: 1;
+        grid-row: 1;
+        justify-self: center;
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .pres-statement-content h2 {
+        grid-column: 1;
+        grid-row: 2;
+        text-align: center;
+        font-size: 2rem;
+    }
+
+    .pres-statement-content h3 {
+        grid-column: 1;
+        grid-row: 3;
+        text-align: center;
+        font-size: 1.5rem;
+    }
+
+    .pres-statement-content p {
+        grid-column: 2;
+        grid-row: 1/4;
+    }
+
+    .about-heading {
+        height: 200px;
+    }
+
+    .services-heading {
+        height: 200px;
+    }
+
+    .services-image-1 {
+        display:inline-block;
+        width: 30%;
+        object-fit: cover;
+    }
+
+    .subscribe {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+}
+
+/* Desktop layout*/
+@media (min-width: 1100px) {
+
+.logo {
+    width: 50px;
+    height: auto;
+}
+
+
+.main-navigation a {
+    font-size: 18px;
+}
+
+h1 {
+    font-size: 4rem;
+}
+
+h2 {
+    font-size: 3.5rem;
+}
+
+h3 {
+    font-size: 3rem;
+}
+
+h4 {
+    font-size: 2.75rem;
+}
+
+p {
+    font-size: 1.5rem;
+
+}
+
+
+.hero{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    padding: 5rem 5rem;
+    gap: 2rem;
+}
+
+.hero-heading-text {
+    grid-column: 1;
+    grid-row: 1;
+    text-align: left;
+}
+
+.hero-icons {
+    grid-column: 1;
+    grid-row: 2;
+    justify-self: start;
+}
+
+.hero-button {
+    grid-column: 1;
+    grid-row: 3;
+    justify-self: start;
+}
+
+.hero-image {
+    grid-column: 2;
+    grid-row: 1/4;
+    width: 100%;
+    height: auto;
+    margin-top: 0;
+    padding: 0;
+}
+
+.discover-1, .discover-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 2rem;
+    padding: 5rem 5rem;
+}
+
+.discover-image-1, .discover-image-2 {
+    width: 100%;
+    aspect-ratio: 2/1;
+}
+
+.discover-image-2 {
+    grid-column: 2;
+    grid-row: 1/4;
+}
+
+  .pres-statement-content {
+        max-width: 1300px;
+    }
+
+    .about-intro{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        padding: 4rem 3rem;
+        gap: 2rem;
+        background-color: #ffffff;
+        margin: 0;
+    }
+
+    .about-intro-image {
+        width: 50%;
+        height: auto;
+        padding:0;
+        margin-top: 2rem;
+    }
+
+    .about-content {
+        flex-direction: row;
+        align-items: center;
+        text-align: left;
+        padding-bottom: 2rem;
+        margin: 0;
+    }
+
+    .thanks-links {
+        flex-direction: row;
+        gap: 4rem;
+    }
+
+    .contact-section {
+    flex-direction: row;
+    }
+
+    .location {
+        flex-direction: row;
+    }
+    .location iframe {
+        width: 100%;
+        height: 500px;
+        border: 0;
+        border-radius: 10px;
+        margin-top: 1rem;
+    }
+}
